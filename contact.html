@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — The Rabbit Hole</title>
+  <meta name="description" content="Get in touch with the editorial team at The Rabbit Hole. Submit story tips, feedback, or general inquiries." />
+  
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Ambient Orbs -->
+  <div class="ambient-glow">
+    <div class="ambient-orb-1"></div>
+    <div class="ambient-orb-2"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🕳️</div>
+        <div class="logo-text">The Rabbit <span>Hole</span></div>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="blog.html#categories" class="nav-link">Categories</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn search-toggle" aria-label="Search articles">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <button class="icon-btn theme-toggle" aria-label="Toggle theme">
+          <span class="theme-icon"></span>
+        </button>
+        <button class="icon-btn hamburger-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav">
+    <a href="index.html" class="mobile-nav-link">Home</a>
+    <a href="blog.html" class="mobile-nav-link">Blog</a>
+    <a href="blog.html#categories" class="mobile-nav-link">Categories</a>
+    <a href="about.html" class="mobile-nav-link">About</a>
+    <a href="contact.html" class="mobile-nav-link active">Contact</a>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="search-modal">
+    <div class="search-box-wrapper">
+      <div class="search-input-group">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="quick-search-input" placeholder="Search mysteries, psychology, stories..." />
+        <button class="search-close-btn" aria-label="Close search">✕</button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+      <div class="container">
+        <h1 class="page-title">Get in Touch</h1>
+        <p class="page-subtitle">Have a mystery to report, a story submission, or feedback? Drop us a line.</p>
+      </div>
+    </section>
+
+    <div class="container contact-container">
+      <div class="contact-wrapper">
+        <!-- LEFT INFO PANEL -->
+        <div class="contact-info-panel">
+          <div>
+            <h2 style="font-family: var(--font-heading); font-size: 1.6rem; color: var(--text-primary); margin-bottom: 16px;">
+              Story Submissions & Inquiries
+            </h2>
+            <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6; margin-bottom: 28px;">
+              We welcome tip-offs on unusual events, historically documented anomalies, or cognitive psychology research proposals.
+            </p>
+
+            <div style="display: flex; flex-direction: column; gap: 20px;">
+              <div style="display: flex; gap: 14px; align-items: flex-start;">
+                <span style="font-size: 1.2rem;">📧</span>
+                <div>
+                  <strong style="color: var(--text-primary); display: block; font-size: 0.9rem;">Editorial Email</strong>
+                  <span style="color: var(--text-secondary); font-size: 0.88rem;">editor@rabbithole.magazine</span>
+                </div>
+              </div>
+
+              <div style="display: flex; gap: 14px; align-items: flex-start;">
+                <span style="font-size: 1.2rem;">📍</span>
+                <div>
+                  <strong style="color: var(--text-primary); display: block; font-size: 0.9rem;">Editorial Office</strong>
+                  <span style="color: var(--text-secondary); font-size: 0.88rem;">San Francisco, CA — 2026 Edition</span>
+                </div>
+              </div>
+
+              <div style="display: flex; gap: 14px; align-items: flex-start;">
+                <span style="font-size: 1.2rem;">⏱️</span>
+                <div>
+                  <strong style="color: var(--text-primary); display: block; font-size: 0.9rem;">Response Time</strong>
+                  <span style="color: var(--text-secondary); font-size: 0.88rem;">Within 24–48 hours</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
+            <div style="font-size: 0.82rem; color: var(--accent-gold); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px;">
+              🔒 Confidentiality Notice
+            </div>
+            <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
+              Sources and archival contributors may request anonymous attribution for sensitive investigative tips.
+            </p>
+          </div>
+        </div>
+
+        <!-- RIGHT FORM PANEL -->
+        <div class="contact-form-panel">
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name" class="form-label">Full Name *</label>
+              <input type="text" id="contact-name" class="form-control" placeholder="e.g. Eleanor Vance" required />
+              <div class="error-text">Please enter your name.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email" class="form-label">Email Address *</label>
+              <input type="email" id="contact-email" class="form-control" placeholder="e.g. eleanor@example.com" required />
+              <div class="error-text">Please enter a valid email address.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject" class="form-label">Subject *</label>
+              <input type="text" id="contact-subject" class="form-control" placeholder="e.g. Story Tip / General Feedback" required />
+              <div class="error-text">Please enter a subject.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Your Message *</label>
+              <textarea id="contact-message" class="form-control" placeholder="Tell us your story, suggestion, or question..." required></textarea>
+              <div class="error-text">Message must be at least 10 characters long.</div>
+            </div>
+
+            <div id="contact-form-notice" class="newsletter-msg" style="display: none; margin-bottom: 16px;"></div>
+
+            <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+              <button type="submit" class="btn btn-primary" style="flex: 1;">
+                Send Message
+              </button>
+              <button type="button" id="clear-form-btn" class="btn btn-secondary">
+                Clear Form
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🕳️</div>
+            <div class="logo-text">The Rabbit <span>Hole</span></div>
+          </a>
+          <p>A non-technical digital publication exploring mysteries, human mind, strange events, and forgotten history.</p>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Categories</h3>
+          <ul class="footer-links">
+            <li><a href="blog.html?category=Mysteries">Mysteries</a></li>
+            <li><a href="blog.html?category=Psychology">Psychology</a></li>
+            <li><a href="blog.html?category=History">History</a></li>
+            <li><a href="blog.html?category=Human%20Behavior">Human Behavior</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Legal & Info</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">Editorial Standards</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 The Rabbit Hole Magazine. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

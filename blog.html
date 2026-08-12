@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore the Rabbit Hole — Articles & Archives</title>
+  <meta name="description" content="Browse articles on mysteries, psychology, human behavior, strange places, and unexplained historical events." />
+  
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Ambient Background Orbs -->
+  <div class="ambient-glow">
+    <div class="ambient-orb-1"></div>
+    <div class="ambient-orb-2"></div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🕳️</div>
+        <div class="logo-text">The Rabbit <span>Hole</span></div>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="blog.html" class="nav-link active">Blog</a>
+        <a href="blog.html#categories" class="nav-link">Categories</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn search-toggle" aria-label="Search articles">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <button class="icon-btn theme-toggle" aria-label="Toggle theme">
+          <span class="theme-icon"></span>
+        </button>
+        <button class="icon-btn hamburger-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav">
+    <a href="index.html" class="mobile-nav-link">Home</a>
+    <a href="blog.html" class="mobile-nav-link active">Blog</a>
+    <a href="blog.html#categories" class="mobile-nav-link">Categories</a>
+    <a href="about.html" class="mobile-nav-link">About</a>
+    <a href="contact.html" class="mobile-nav-link">Contact</a>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="search-modal">
+    <div class="search-box-wrapper">
+      <div class="search-input-group">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="quick-search-input" placeholder="Search mysteries, psychology, stories..." />
+        <button class="search-close-btn" aria-label="Close search">✕</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+      <div class="container">
+        <h1 class="page-title">Explore the Rabbit Hole</h1>
+        <p class="page-subtitle">Choose a topic and start exploring stories that challenge the ordinary.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- SEARCH & FILTER CONTROLS -->
+      <div class="filter-bar-container">
+        <!-- Live Search Box -->
+        <div class="blog-search-wrap">
+          <svg class="search-icon-inside" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="text" id="blog-search" class="blog-search-input" placeholder="Search articles by title or keyword..." />
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="category-filter-pills" id="category-pills">
+          <!-- Rendered dynamically by script.js -->
+        </div>
+      </div>
+
+      <!-- ARTICLES GRID -->
+      <section class="articles-grid" id="blog-articles-grid">
+        <!-- Rendered dynamically by script.js -->
+      </section>
+
+      <!-- NO RESULTS PLACEHOLDER -->
+      <div class="no-results" id="no-results-box" style="display: none;">
+        <div class="no-results-icon">🔎</div>
+        <h2>No stories found</h2>
+        <p style="color: var(--text-secondary); margin-top: 8px;">Try searching for a different keyword or select another category filter.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🕳️</div>
+            <div class="logo-text">The Rabbit <span>Hole</span></div>
+          </a>
+          <p>A non-technical digital publication exploring mysteries, human mind, strange events, and forgotten history.</p>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Categories</h3>
+          <ul class="footer-links">
+            <li><a href="blog.html?category=Mysteries">Mysteries</a></li>
+            <li><a href="blog.html?category=Psychology">Psychology</a></li>
+            <li><a href="blog.html?category=History">History</a></li>
+            <li><a href="blog.html?category=Human%20Behavior">Human Behavior</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Legal & Info</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">Editorial Standards</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 The Rabbit Hole Magazine. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article — The Rabbit Hole</title>
+  <meta name="description" content="Read full story on mysteries, psychology, human behavior and unexplained history." />
+  
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Reading Progress Bar -->
+  <div id="progress-bar-container">
+    <div id="progress-bar"></div>
+  </div>
+
+  <!-- Ambient Orbs -->
+  <div class="ambient-glow">
+    <div class="ambient-orb-1"></div>
+    <div class="ambient-orb-2"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🕳️</div>
+        <div class="logo-text">The Rabbit <span>Hole</span></div>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="blog.html" class="nav-link active">Blog</a>
+        <a href="blog.html#categories" class="nav-link">Categories</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn search-toggle" aria-label="Search articles">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <button class="icon-btn theme-toggle" aria-label="Toggle theme">
+          <span class="theme-icon"></span>
+        </button>
+        <button class="icon-btn hamburger-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav">
+    <a href="index.html" class="mobile-nav-link">Home</a>
+    <a href="blog.html" class="mobile-nav-link active">Blog</a>
+    <a href="blog.html#categories" class="mobile-nav-link">Categories</a>
+    <a href="about.html" class="mobile-nav-link">About</a>
+    <a href="contact.html" class="mobile-nav-link">Contact</a>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="search-modal">
+    <div class="search-box-wrapper">
+      <div class="search-input-group">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="quick-search-input" placeholder="Search mysteries, psychology, stories..." />
+        <button class="search-close-btn" aria-label="Close search">✕</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+    <div class="container" style="padding-top: 20px;">
+      <!-- Back to Blog Button -->
+      <a href="blog.html" class="btn btn-secondary" style="margin-bottom: 20px;">
+        ← Back to All Stories
+      </a>
+
+      <!-- ARTICLE HEADER -->
+      <header class="article-header" id="article-header-container">
+        <!-- Dynamic header rendered via script.js -->
+      </header>
+
+      <!-- ARTICLE HERO IMAGE -->
+      <div class="article-hero-frame">
+        <img id="article-hero-img" class="article-hero-img" src="" alt="Article Banner Image" />
+        <div id="article-img-caption" class="article-img-caption"></div>
+      </div>
+
+      <!-- ARTICLE LAYOUT (BODY + SIDEBAR) -->
+      <div class="article-layout">
+        <article class="article-body-content" id="article-body-container">
+          <!-- Dynamic article content rendered via script.js -->
+        </article>
+
+        <!-- SIDEBAR -->
+        <aside class="article-sidebar">
+          <div class="sidebar-widget">
+            <h3 class="widget-title">Share Article</h3>
+            <div class="share-buttons">
+              <button class="share-btn" aria-label="Copy article link">🔗 Copy Link</button>
+              <button class="share-btn" aria-label="Share on X">𝕏 Share</button>
+            </div>
+          </div>
+
+          <div class="sidebar-widget">
+            <h3 class="widget-title">About The Author</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6;">
+              Independent researchers and journalists dedicated to exploring the boundaries of science, human psychology, and history.
+            </p>
+          </div>
+        </aside>
+      </div>
+
+      <!-- RELATED ARTICLES SECTION -->
+      <section style="margin-bottom: 80px;">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <span class="section-tag">Continue Exploring</span>
+            <h2 class="section-title">Related Stories</h2>
+          </div>
+        </div>
+        <div class="articles-grid" id="related-articles-grid">
+          <!-- Rendered dynamically by script.js -->
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🕳️</div>
+            <div class="logo-text">The Rabbit <span>Hole</span></div>
+          </a>
+          <p>A non-technical digital publication exploring mysteries, human mind, strange events, and forgotten history.</p>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Categories</h3>
+          <ul class="footer-links">
+            <li><a href="blog.html?category=Mysteries">Mysteries</a></li>
+            <li><a href="blog.html?category=Psychology">Psychology</a></li>
+            <li><a href="blog.html?category=History">History</a></li>
+            <li><a href="blog.html?category=Human%20Behavior">Human Behavior</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Legal & Info</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">Editorial Standards</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 The Rabbit Hole Magazine. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
